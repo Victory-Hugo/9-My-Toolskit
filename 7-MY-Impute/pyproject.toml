@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "MY-Impute"
+version = "0.1.0"
+description = "Tree-aware mtDNA imputation command line software."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "pysam",
+    "PyYAML",
+    "h5py",
+    "pyarrow",
+    "rich",
+]
+
+[project.scripts]
+my-impute = "my_impute.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "python"}
+
+[tool.setuptools.packages.find]
+where = ["python"]
+
+[tool.pytest.ini_options]
+pythonpath = ["python"]

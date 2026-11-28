@@ -1,0 +1,28 @@
+##fileformat=VCFv4.2
+##reference=rCRS
+##INFO=<ID=SOURCE,Number=1,Type=String,Description="Imputation source">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=GP,Number=1,Type=Float,Description="Genotype posterior probability">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	Random_10
+chrM	73	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	263	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	709	.	G	A	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	750	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	1438	.	A	G	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	2706	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	5465	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	6293	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	7028	.	C	T	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	8860	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	9123	.	G	A	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	11719	.	G	A	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	13356	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	14049	.	C	T	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	14766	.	C	T	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	15326	.	A	G	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	16189	.	T	C	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	16189	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	16217	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	16261	.	C	T	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	16299	.	A	G	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	16519	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000

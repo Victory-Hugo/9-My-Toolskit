@@ -1,0 +1,9 @@
+{
+  "resolved_node": "E1",
+  "resolved_level": "meso",
+  "placement_posterior": 0.29694105943796556,
+  "calibrated_posterior": 0.6923076923076923,
+  "top1_node": "E1a1c",
+  "top1_posterior": 0.29694105943796556,
+  "candidate_count": 9
+}

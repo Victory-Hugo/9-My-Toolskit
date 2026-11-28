@@ -1,0 +1,6 @@
+include README.md
+include environment.yaml
+recursive-include configs *.yaml
+recursive-include data/reference *
+recursive-include examples *
+recursive-include panel *

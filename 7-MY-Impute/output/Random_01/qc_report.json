@@ -1,0 +1,22 @@
+{
+  "sample_id": "Random_01",
+  "n_observed": 1581,
+  "n_unreliable_observed": 0,
+  "n_imputed": 13353,
+  "n_filtered_unreliable": 20,
+  "n_imputed_no_data": 0,
+  "candidate_count": 7,
+  "qc_version": "v2_site_localization",
+  "quality_score": 0.72,
+  "quality_level": "B",
+  "site_quality_score": 0.9999306385198824,
+  "localization_score": 0.72,
+  "typed_fraction": 0.10586580956207312,
+  "mean_imputed_posterior": 0.9999361665776964,
+  "high_confidence_imputed_fraction": 0.9999251104620684,
+  "top_candidate_weight": 0.5543175487465928,
+  "effective_candidate_count": 2.5694491516969538,
+  "candidate_shared_meso": true,
+  "candidate_shared_macro": true,
+  "top_likelihood_gap": 0.7289566332566579
+}

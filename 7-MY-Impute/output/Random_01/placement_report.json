@@ -1,0 +1,9 @@
+{
+  "resolved_node": "M12",
+  "resolved_level": "meso",
+  "placement_posterior": 0.5543175487465928,
+  "calibrated_posterior": 0.9074626865671642,
+  "top1_node": "M12a1",
+  "top1_posterior": 0.5543175487465928,
+  "candidate_count": 7
+}

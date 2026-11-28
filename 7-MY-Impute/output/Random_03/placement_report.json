@@ -1,0 +1,9 @@
+{
+  "resolved_node": "Y",
+  "resolved_level": "full",
+  "placement_posterior": 0.9492627927146572,
+  "calibrated_posterior": 0.9746835443037974,
+  "top1_node": "Y",
+  "top1_posterior": 0.9492627927146572,
+  "candidate_count": 4
+}

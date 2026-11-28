@@ -1,0 +1,12 @@
+##fileformat=VCFv4.2
+##reference=rCRS
+##INFO=<ID=SOURCE,Number=1,Type=String,Description="Imputation source">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=GP,Number=1,Type=Float,Description="Genotype posterior probability">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	Random_09
+chrM	263	.	A	G	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	477	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	750	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:0.7929
+chrM	8860	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:0.8286
+chrM	15326	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:0.8286
+chrM	16519	.	T	C	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000

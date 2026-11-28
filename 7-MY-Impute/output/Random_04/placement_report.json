@@ -1,0 +1,9 @@
+{
+  "resolved_node": "U2",
+  "resolved_level": "meso",
+  "placement_posterior": 0.6666666666666671,
+  "calibrated_posterior": 0.9074626865671642,
+  "top1_node": "U2d2",
+  "top1_posterior": 0.6666666666666671,
+  "candidate_count": 2
+}

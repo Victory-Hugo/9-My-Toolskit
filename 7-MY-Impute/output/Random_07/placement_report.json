@@ -1,0 +1,9 @@
+{
+  "resolved_node": "",
+  "resolved_level": "unresolved",
+  "placement_posterior": 0.6146223377614544,
+  "calibrated_posterior": 0.9074626865671642,
+  "top1_node": "A",
+  "top1_posterior": 0.6146223377614544,
+  "candidate_count": 5
+}

@@ -1,0 +1,47 @@
+##fileformat=VCFv4.2
+##reference=rCRS
+##INFO=<ID=SOURCE,Number=1,Type=String,Description="Imputation source">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=GP,Number=1,Type=Float,Description="Genotype posterior probability">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	Random_01
+chrM	73	.	A	G	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	125	.	T	C	.	PASS	SOURCE=imputed	GT:GP	1/1:0.9443
+chrM	125	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	127	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	128	.	C	T	.	PASS	SOURCE=imputed	GT:GP	1/1:0.9443
+chrM	151	.	C	T	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	263	.	A	G	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	318	.	T	C	.	PASS	SOURCE=imputed	GT:GP	1/1:0.9053
+chrM	489	.	T	C	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	750	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	750	.	A	G	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	1438	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	2706	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	3450	.	C	T	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	4170	.	C	T	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	4242	.	C	T	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	4769	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	5580	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	7028	.	C	T	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	8701	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	8860	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	9540	.	T	C	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	10398	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	10400	.	C	T	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	10873	.	T	C	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	11719	.	G	A	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	12030	.	A	G	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	12358	.	A	G	.	PASS	SOURCE=imputed	GT:GP	1/1:0.9944
+chrM	12372	.	G	A	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	12705	.	C	T	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	14569	.	G	A	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	14727	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	14766	.	C	T	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	14783	.	T	C	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	15010	.	A	G	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	15043	.	G	A	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000
+chrM	15326	.	A	G	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	16093	.	T	C	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	16234	.	C	T	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	16258	.	A	T	.	PASS	SOURCE=observed	GT:GP	1/1:1.0000
+chrM	16290	.	C	T	.	PASS	SOURCE=imputed	GT:GP	1/1:1.0000

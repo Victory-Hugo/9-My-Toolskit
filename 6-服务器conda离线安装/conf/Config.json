@@ -1,0 +1,33 @@
+{
+  "project": {
+    "name": "conda-env-paml",
+    "project_dir": "/mnt/f/OneDrive/文档（科研）/脚本/Download/9-My-Toolskit/6-服务器conda离线安装/"
+  },
+  "paths": {
+    "output_root": "output",
+    "dist_dir": "dist",
+    "tmp_dir": "tmp",
+    "log_dir": "logs"
+  },
+  "runtime": {
+    "bootstrap_python": "python3",
+    "jobs": 16
+  },
+  "tools": {
+    "conda": "/home/luolintao/miniconda3/bin/conda",
+    "tar": "tar"
+  },
+  "export": {
+    "env_name": "paml",
+    "pip_download_mode": "prefer_binary",
+    "healthcheck_imports": [
+      "allel",
+      "numpy",
+      "pandas"
+    ]
+  },
+  "install": {
+    "bundle_input": "/home/luolintao/0-tmp/1-软件安装包/dist/conda-env-offline-sync-paml.tar.gz",
+    "target_prefix": "/home/luolintao/miniconda3/envs/paml"
+  }
+}

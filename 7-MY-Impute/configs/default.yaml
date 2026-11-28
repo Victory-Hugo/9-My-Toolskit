@@ -1,0 +1,21 @@
+# MY-Impute 
+project:
+  base_dir: "."
+
+data:
+  rcrs_fasta: "data/reference/rcrs.fasta"
+
+runtime:
+  error_rate: 0.005
+  candidate_delta: 4.605
+  candidate_n_max: 10
+  candidate_topo_max_dist: 0
+  use_freq_prior: true
+  use_site_weights: false
+  resolve_full_threshold: 0.8
+  min_posterior_fasta: 0.0
+  min_posterior_vcf: 0.60
+  quality_A: 0.9
+  quality_B: 0.7
+  quality_C: 0.4
+  ancestral_only: true

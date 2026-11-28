@@ -1,0 +1,9 @@
+{
+  "resolved_node": "H",
+  "resolved_level": "macro",
+  "placement_posterior": 0.3142857142856998,
+  "calibrated_posterior": 0.7169811320754716,
+  "top1_node": "H1c",
+  "top1_posterior": 0.3142857142856998,
+  "candidate_count": 10
+}

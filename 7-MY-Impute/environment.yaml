@@ -1,0 +1,17 @@
+name: MY-Impute
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - pysam
+  - pyyaml
+  - h5py
+  - pyarrow
+  - rich
+  - pytest
+  - pip
+  - pip:
+      - -e .

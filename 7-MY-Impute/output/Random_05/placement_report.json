@@ -1,0 +1,9 @@
+{
+  "resolved_node": "F2h",
+  "resolved_level": "full",
+  "placement_posterior": 1.0,
+  "calibrated_posterior": 0.9770642201834863,
+  "top1_node": "F2h",
+  "top1_posterior": 1.0,
+  "candidate_count": 1
+}

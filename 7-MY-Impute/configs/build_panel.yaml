@@ -1,0 +1,29 @@
+# =====================================================================
+# build_panel.yaml — 构建参考面板（Phase 1 数据底座）的配置
+# 用途：被 `my-impute build-panel --config configs/build_panel.yaml` 读取。
+# 注意：这与 configs/default.yaml 不同——
+#   - configs/default.yaml  ：填补（impute）阶段的运行参数，panel 已建好时使用。
+#   - configs/build_panel.yaml：从原始数据「构建」panel 时使用（即本文件）。
+# =====================================================================
+
+project:
+  base_dir: "."                                           # 项目根目录（相对路径以此为基准）。
+  name: "build_reference_panel"                           # 当前阶段名称。
+
+# --------------------------------------------------------------------- #
+# 构建输入 —— panel 的基因型来源
+# --------------------------------------------------------------------- #
+data:
+  vcf: "data/2-merged_clean.vcf.gz"                      # 合并 VCF，含真实样本和 Haplogroup_* 祖先节点的基因型。
+  phylotree_json: "data/1-phylotree_build_17.3.json"     # PhyloTree JSON，用于节点表和分支突变表。
+  sample_table: "data/3-sample_haplogroups.tsv"          # 样本分型表（SampleID + Haplogroup）。支持 .tsv/.csv/.txt/.xlsx。
+  # sheet_name: "质量控制"                                 # （可选）读取 TSV 时忽略。
+  # unreliable_sites_tsv: "data/unreliable_sites.tsv"     # （可选）不可靠位点列表，用于位点可靠性表。
+
+# --------------------------------------------------------------------- #
+# 本阶段目录
+# --------------------------------------------------------------------- #
+paths:
+  python_dir: "python"                                    # Python 模块目录。
+  log_dir: "log"                                          # 日志目录。
+  output_step1_table: "panel"      # 参考面板主输出目录。

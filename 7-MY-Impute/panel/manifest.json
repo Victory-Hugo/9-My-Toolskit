@@ -1,0 +1,19 @@
+{
+  "build_time": "2026-06-17 10:20:19",
+  "elapsed_seconds": 873.9,
+  "config": "/mnt/f/OneDrive/文档（科研）/脚本/Download/9-My-Toolskit/7-MY-Impute/configs/build_panel.yaml",
+  "n_nodes": 6234,
+  "n_samples": 81677,
+  "n_variant_sites": 14954,
+  "checksums": {
+    "nodes.parquet": "9f79150b2564a5c560d196a6e7c7bd83",
+    "branch_mutations.parquet": "042f6a523df11d8ff20e24c53516d236",
+    "ancestral.npz": "f70bb3319fb5d38bc9457e299c8672cb",
+    "sample_genotypes.h5": "d1f5c003a4e2f7e02c84bf8450c23fc8",
+    "samples.parquet": "662743dcba34590a8029d1152edfb5f1",
+    "descendant_index.parquet": "51450eaa4cc4c2401296cdb826c28ee9",
+    "node_sample_counts.json": "e637f61818ea3205871afdc0982a2939",
+    "site_reliability.tsv": "682acc29ebef7dd090c1992e48a0488d"
+  },
+  "note": "sample IDs anonymized (MYI scheme)."
+}
